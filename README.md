@@ -31,12 +31,14 @@ Curso **Gestão da Tecnologia da Informação na UMC**. Desenvolvo projetos web 
 Participação no total de bytes de código que a API do GitHub identifica nos meus repositórios públicos, excluindo forks. O GitHub Actions recalcula as oito primeiras a cada quatro horas.
 
 <!-- TOP_LANGS:START -->
-| Linguagem | Participação | Distribuição |
-| :--- | :---: | :--- |
-| **Python** | `74.80%` | `██████████████████░░░░░░` |
-| **TypeScript** | `17.79%` | `████░░░░░░░░░░░░░░░░░░░░` |
-| **CSS** | `2.52%` | `█░░░░░░░░░░░░░░░░░░░░░░░` |
-| **Java** | `2.07%` | `░░░░░░░░░░░░░░░░░░░░░░░░` |
-| **HTML** | `2.02%` | `░░░░░░░░░░░░░░░░░░░░░░░░` |
-| **JavaScript** | `0.75%` | `░░░░░░░░░░░░░░░░░░░░░░░░` |
+
+| Linguagem | Distribuição | Participação |
+| :--- | :--- | ---: |
+| **Python** | `███████████████░░░░░` | 74,8% |
+| **TypeScript** | `████░░░░░░░░░░░░░░░░` | 17,8% |
+| **CSS** | `█░░░░░░░░░░░░░░░░░░░` | 2,5% |
+| **Java** | `█░░░░░░░░░░░░░░░░░░░` | 2,1% |
+| **HTML** | `█░░░░░░░░░░░░░░░░░░░` | 2,0% |
+| **JavaScript** | `█░░░░░░░░░░░░░░░░░░░` | 0,8% |
+
 <!-- TOP_LANGS:END -->
