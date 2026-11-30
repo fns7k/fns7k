@@ -31,6 +31,7 @@ Curso **Gestão da Tecnologia da Informação na UMC**. Desenvolvo projetos web 
 Participação no total de bytes de código que a API do GitHub identifica nos meus repositórios públicos, excluindo forks. O GitHub Actions recalcula as oito primeiras a cada quatro horas.
 
 <!-- ================= CARD DINÂMICO AUTOMÁTICO ================= -->
+<!-- ================= CARD DINÂMICO AUTOMÁTICO ================= -->
 <div align="center">
-  <img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fns7k&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages">
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fns7k&layout=donut&langs_count=8&card_width=920&bg_color=00000000&title_color=38bdf8&text_color=e6edf3&icon_color=38bdf8&hide_border=true" alt="Top Languages">
 </div>
