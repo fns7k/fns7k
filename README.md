@@ -32,5 +32,5 @@ Participação no total de bytes de código que a API do GitHub identifica nos m
 
 <!-- ================= CARD DINÂMICO AUTOMÁTICO ================= -->
 <div align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fns7k&layout=compact&langs_count=8&card_width=920&bg_color=00000000&title_color=38bdf8&text_color=e6edf3&icon_color=38bdf8&hide_border=true" alt="Top Languages">
+  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fns7k&layout=normal&langs_count=8&hide=tex&hide_title=true&card_width=920&bg_color=00000000&text_color=e6edf3&icon_color=38bdf8&hide_border=true" alt="Top Languages">
 </div>
