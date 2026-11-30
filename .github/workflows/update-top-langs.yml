@@ -1,79 +1,101 @@
-name: Update Top Languages
+name: Atualizar linguagens do perfil
 
 on:
   schedule:
-    - cron: "0 6 * * *" # Roda todo dia às 06:00 UTC
-  workflow_dispatch: # Permite rodar manualmente na aba Actions
+    - cron: "23 */4 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/update-top-langs.yml
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-top-languages
+  cancel-in-progress: false
+
 jobs:
-  update-langs:
+  update:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
 
-      - name: Fetch language stats and update README
+      - name: Atualizar tabela com dados do GitHub
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: fns7k
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
         run: |
-          python3 - << 'EOF'
-          import os, re, urllib.request, json
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          from collections import Counter
+          from pathlib import Path
+          from urllib.request import Request, urlopen
 
-          token = os.environ["GH_TOKEN"]
-          user = os.environ["USERNAME"]
-          headers = {
-              "Authorization": f"Bearer {token}",
-              "Accept": "application/vnd.github+json",
-              "User-Agent": "readme-top-langs-updater"
-          }
+          headers = {"Accept": "application/vnd.github+json", "User-Agent": "profile-languages"}
+          if token := os.environ.get("GH_TOKEN"):
+              headers["Authorization"] = f"Bearer {token}"
 
-          def api_get(url):
-              req = urllib.request.Request(url, headers=headers)
-              with urllib.request.urlopen(req) as resp:
-                  return json.loads(resp.read().decode())
+          def get(path):
+              request = Request(f"https://api.github.com{path}", headers=headers)
+              with urlopen(request, timeout=25) as response:
+                  next_page = 'rel="next"' in response.headers.get("Link", "")
+                  return json.load(response), next_page
 
-          repos = api_get(f"https://api.github.com/users/{user}/repos?per_page=100&type=owner")
-          totals = {}
+          owner = os.environ["PROFILE_OWNER"]
+          totals = Counter()
+          page = 1
 
-          for repo in repos:
-              if repo.get("fork"):
-                  continue
-              langs = api_get(repo["languages_url"])
-              for lang, bytes_count in langs.items():
-                  totals[lang] = totals.get(lang, 0) + bytes_count
+          while True:
+              repos, next_page = get(f"/users/{owner}/repos?type=owner&per_page=100&page={page}")
+              for repo in repos:
+                  if not repo["fork"] and not repo["private"]:
+                      languages, _ = get(f"/repos/{repo['full_name']}/languages")
+                      totals.update(languages)
+              if not next_page:
+                  break
+              page += 1
 
-          total_bytes = sum(totals.values()) or 1
-          ranked = sorted(totals.items(), key=lambda x: x[1], reverse=True)[:8]
+          total = sum(totals.values())
+          rows = []
+          ranked = sorted(totals.items(), key=lambda item: (-item[1], item[0].casefold()))
+          for language, count in ranked[:8]:
+              share = 100 * count / total
+              filled = max(1, round(share / 5))
+              bar = "█" * filled + "░" * (20 - filled)
+              percent = "<0,1%" if share < 0.05 else f"{share:.1f}%".replace(".", ",")
+              rows.append(f"| **{language}** | `{bar}` | {percent} |")
 
-          lines = [
-              f"* **{lang}** — `{(count / total_bytes) * 100:.1f}%`"
-              for lang, count in ranked
-          ]
-          block = "\n".join(lines) if lines else "* No public language data yet"
-
-          with open("README.md", "r", encoding="utf-8") as f:
-              content = f.read()
-
-          new_content, count = re.subn(
-              r"(<!-- TOP_LANGS:START -->\n).*?(\n<!-- TOP_LANGS:END -->)",
-              rf"\1{block}\2",
-              content,
-              flags=re.DOTALL
+          table = ["| Linguagem | Distribuição | Participação |", "| :--- | :--- | ---: |"]
+          block = "\n".join(table + rows) if rows else "Sem dados de linguagens nos repositórios públicos."
+          readme = Path("README.md")
+          content = readme.read_text(encoding="utf-8")
+          start, end = "<!-- TOP_LANGS:START -->", "<!-- TOP_LANGS:END -->"
+          pattern = rf"(?m)^{re.escape(start)}\n.*?^{re.escape(end)}$"
+          updated, matches = re.subn(
+              pattern, lambda _: f"{start}\n\n{block}\n\n{end}", content, flags=re.DOTALL
           )
+          if matches != 1 or content.count(start) != 1 or content.count(end) != 1:
+              raise SystemExit("O README precisa conter exatamente um par de marcadores TOP_LANGS.")
+          if updated != content:
+              readme.write_text(updated, encoding="utf-8")
+          PY
 
-          if count > 0:
-              with open("README.md", "w", encoding="utf-8") as f:
-                  f.write(new_content)
-          EOF
-
-      - name: Commit and push changes
+      - name: Publicar alterações
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
-          git diff --staged --quiet || git commit -m "chore: update top languages stats"
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "chore: atualizar linguagens do perfil"
+          git pull --rebase
           git push
