@@ -30,7 +30,13 @@ Curso **Gestão da Tecnologia da Informação na UMC**. Desenvolvo projetos web 
 
 Participação no total de bytes de código que a API do GitHub identifica nos meus repositórios públicos, excluindo forks. O GitHub Actions recalcula as oito primeiras a cada quatro horas.
 
-<!-- ================= CARD DINÂMICO AUTOMÁTICO ================= -->
-<div align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fns7k&layout=compact&langs_count=6&hide=tex&hide_title=true&card_width=920&bg_color=00000000&text_color=e6edf3&icon_color=38bdf8&hide_border=true" alt="Top Languages">
-</div>
+<!-- TOP_LANGS:START -->
+| Linguagem | Participação | Distribuição |
+| :--- | :---: | :--- |
+| **Python** | `74.80%` | `██████████████████░░░░░░` |
+| **TypeScript** | `17.79%` | `████░░░░░░░░░░░░░░░░░░░░` |
+| **CSS** | `2.52%` | `█░░░░░░░░░░░░░░░░░░░░░░░` |
+| **Java** | `2.07%` | `░░░░░░░░░░░░░░░░░░░░░░░░` |
+| **HTML** | `2.02%` | `░░░░░░░░░░░░░░░░░░░░░░░░` |
+| **JavaScript** | `0.75%` | `░░░░░░░░░░░░░░░░░░░░░░░░` |
+<!-- TOP_LANGS:END -->
