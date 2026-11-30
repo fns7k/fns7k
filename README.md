@@ -1,174 +1,85 @@
-## Hi, I'm Gustavo Andrigo.
+<div align="center">
 
-<img src="https://media1.tenor.com/m/4xc-yUo6E_cAAAAC/miguel-o%27hara.gif" width="300px" align="right" alt="Miguel O'Hara">
+# Hi, I'm Gustavo Andrigo 👋
 
-⚡ Currently, I am focused on expanding my knowledge in programming languages like Python and JavaScript, as well as diving into the world of web development.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Developer+%26+Electronics+Technician;Python+%7C+JavaScript+%7C+Web+Development;Turning+Ideas+into+Clean+Code)](https://git.io/typing-svg)
 
-Alongside this, I am enhancing my skills in electronics through my Electronics Technician course at Escola Técnica Estadual Presidente Vargas. I am also proficient in Java Oracle and Power BI, skills I acquired through courses at SENAI Nami Jafet.
+</div>
 
-With each project, my goal is to improve my ability to translate ideas into functional code, always adhering to best practices and clean design principles. My journey as a programmer and electronics technician is marked by stimulating challenges and continuous learning.
+<br>
 
-I am determined to build a strong foundation of technical knowledge and interpersonal skills, essential for my transition into the job market as a professional developer. Every line of code I write represents progress toward my goal of contributing to innovative and inspiring projects. 🐍
+<img src="https://media1.tenor.com/m/4xc-yUo6E_cAAAAC/miguel-o%27hara.gif" width="290px" align="right" alt="Miguel O'Hara">
 
-<!-- &nbsp;
-&nbsp; -->
+⚡ Currently, I am focused on expanding my knowledge in programming languages like **Python** and **JavaScript**, as well as diving into **web development**.
 
-<!-- <div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fns7k&layout=compact&langs_count=16&theme=dracula">
-</div> -->
+🎓 **Education & Background:**
+* **College / Higher Ed:** Studying **[Preencha aqui o nome da faculdade e curso, ex: Análise e Desenvolvimento de Sistemas at FATEC]** *(current)*
+* **Technical Education:** Electronics Technician at **Escola Técnica Estadual Presidente Vargas (ETEC)**
+* **Certifications / Courses:** **Java Oracle** and **Power BI** at **SENAI Nami Jafet**
+
+💡 With each project, I aim to turn ideas into functional, well-structured code following clean design principles and best practices. Combining software development with electronics gives me a practical mindset for solving real problems and building reliable solutions.
+
+🚀 Always learning and building technical and interpersonal skills for my growth as a developer. Every line of code is a step forward. 🐍
 
 <br clear="right">
 
 ---
 
-#### Programming Languages:
+### 📊 Top Languages (Real-Time)
 
-![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)&nbsp;
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)&nbsp;
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)&nbsp;
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)&nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)&nbsp;
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)&nbsp;
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)&nbsp;
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<!-- ================= OPÇÃO A: LISTA ATUALIZADA EM TEMPO REAL VIA GITHUB ACTIONS ================= -->
+<!-- Para ativar, crie o workflow indicado abaixo. O bloco entre TOP_LANGS:START e TOP_LANGS:END será atualizado automaticamente -->
+<!-- TOP_LANGS:START -->
+* **Python** — `42.5%`
+* **JavaScript** — `24.0%`
+* **C++** — `14.5%`
+* **HTML** — `10.0%`
+* **CSS** — `9.0%`
+<!-- TOP_LANGS:END -->
 
----
-
-#### Workstation Tools:
-
-<!-- IDEs & Code Editors -->
-<a href="https://code.visualstudio.com/">
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
-</a>
-&nbsp;
-<!-- <a href="https://visualstudio.microsoft.com/">
-  <img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white" alt="Visual Studio">
-</a>
-&nbsp; -->
-<a href="https://www.jetbrains.com/pycharm/">
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm">
-</a>
-&nbsp;
-<a href="https://eclipseide.org/">
-  <img src="https://img.shields.io/badge/Eclipse-FE7A16?style=for-the-badge&logo=eclipseide&logoColor=white" alt="Eclipse">
-</a>
-&nbsp;
-
-<!-- Version Control -->
-<a href="https://desktop.github.com/">
-  <img src="https://img.shields.io/badge/GitHub%20Desktop-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Desktop">
-</a>
-&nbsp;
-<!-- <a href="https://git-scm.com/">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-</a>
-&nbsp; -->
-
-<!-- Operating Systems & Virtualization -->
-<a href="https://www.linux.org/">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-</a>
-&nbsp;
-<a href="https://www.virtualbox.org/">
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" alt="VirtualBox">
-</a>
-&nbsp;
-<!-- <a href="https://www.docker.com/">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-</a> -->
-
-<!-- Electronics & Embedded Systems -->
-<a href="https://www.arduino.cc/">
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino">
-</a>
-&nbsp;
-<!-- <a href="https://wokwi.com/">
-  <img src="https://img.shields.io/badge/Wokwi-7B2FF7?style=for-the-badge&logo=wokwi&logoColor=white" alt="Wokwi">
-</a>
-&nbsp;
-<a href="https://www.kicad.org/">
-  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad">
-</a> -->
-
-<!-- Database & Backend -->
-<a href="https://www.mysql.com/products/workbench/">
-  <img src="https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench">
-</a>
-&nbsp;
-<a href="https://supabase.com/">
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
-</a>
-&nbsp;
-<a href="https://firebase.google.com/">
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase">
-</a>
-&nbsp;
-
-<!-- Deployment & Cloud -->
-<a href="https://vercel.com/">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-</a>
-&nbsp;
-<!-- <a href="https://github.com/features/codespaces">
-  <img src="https://img.shields.io/badge/GitHub%20Codespaces-181717?style=for-the-badge&logo=githubcodespaces&logoColor=white" alt="GitHub Codespaces">
-</a>
-&nbsp; -->
-
-<!-- Data & Analytics -->
-<a href="https://www.microsoft.com/power-platform/products/power-bi">
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
-</a>
-&nbsp;
-<!-- <a href="https://www.anaconda.com/">
-  <img src="https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white" alt="Anaconda">
-</a> -->
-
-<!-- API Testing -->
-<!-- <a href="https://www.postman.com/">
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman">
-</a>
-&nbsp; -->
-
-<!-- Design & Productivity -->
-<!-- <a href="https://www.figma.com/">
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma">
-</a>
-&nbsp;
-<a href="https://www.notion.so/">
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion">
-</a> -->
-
-<!-- Game Development -->
-<!-- <a href="https://unity.com/">
-  <img src="https://img.shields.io/badge/Unity-FFFFFF?style=for-the-badge&logo=unity&logoColor=black" alt="Unity">
-</a>
-&nbsp; -->
-
-<!-- Browsers & Web -->
-<!-- <a href="https://brave.com/">
-  <img src="https://img.shields.io/badge/Brave-FB542B?style=for-the-badge&logo=Brave&logoColor=white" alt="Brave">
-</a>
-&nbsp;
-<a href="https://www.google.com/">
-  <img src="https://img.shields.io/badge/Google-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google">
-</a> -->
-
-<br>
+<!-- ================= OPÇÃO B: CARD DINÂMICO AUTOMÁTICO ================= -->
+<div align="center">
+  <img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fns7k&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages">
+</div>
 
 ---
 
-## Contacts:
+### 🛠️ Programming Languages
 
-<div align="left">
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+</p>
+
+---
+
+### 💻 Workstation & Tools
+
+| Category | Tools |
+| :--- | :--- |
+| **IDEs & Editors** | [![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/) [![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)](https://www.jetbrains.com/pycharm/) [![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16?style=flat-square&logo=eclipseide&logoColor=white)](https://eclipseide.org/) |
+| **Version Control & OS** | [![GitHub Desktop](https://img.shields.io/badge/GitHub%20Desktop-181717?style=flat-square&logo=github&logoColor=white)](https://desktop.github.com/) [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.linux.org/) [![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)](https://www.virtualbox.org/) |
+| **Electronics & Embedded** | [![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)](https://www.arduino.cc/) |
+| **Database, Cloud & BI** | [![MySQL Workbench](https://img.shields.io/badge/MySQL%20Workbench-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/products/workbench/) [![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com/) [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com/) [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://vercel.com/) [![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)](https://www.microsoft.com/power-platform/products/power-bi) |
+
+---
+
+### 📫 Contacts
+
+<p align="left">
   <a href="mailto:gustavoandrigoalves@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
-  &nbsp;
   <a href="https://wa.me/5511932155323">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp">
   </a>
-  &nbsp;
   <a href="https://www.linkedin.com/in/gustavoandrigo">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-</div>
+</p>
