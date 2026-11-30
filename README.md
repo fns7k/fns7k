@@ -27,17 +27,7 @@
 
 ### 📊 Top Languages (Real-Time)
 
-<!-- ================= OPÇÃO A: LISTA ATUALIZADA EM TEMPO REAL VIA GITHUB ACTIONS ================= -->
-<!-- Para ativar, crie o workflow indicado abaixo. O bloco entre TOP_LANGS:START e TOP_LANGS:END será atualizado automaticamente -->
-<!-- TOP_LANGS:START -->
-* **Python** — `42.5%`
-* **JavaScript** — `24.0%`
-* **C++** — `14.5%`
-* **HTML** — `10.0%`
-* **CSS** — `9.0%`
-<!-- TOP_LANGS:END -->
-
-<!-- ================= OPÇÃO B: CARD DINÂMICO AUTOMÁTICO ================= -->
+<!-- ================= CARD DINÂMICO AUTOMÁTICO ================= -->
 <div align="center">
   <img height="185em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fns7k&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages">
 </div>
