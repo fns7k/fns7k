@@ -1,0 +1,79 @@
+name: Update Top Languages
+
+on:
+  schedule:
+    - cron: "0 6 * * *" # Roda todo dia às 06:00 UTC
+  workflow_dispatch: # Permite rodar manualmente na aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  update-langs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch language stats and update README
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: fns7k
+        run: |
+          python3 - << 'EOF'
+          import os, re, urllib.request, json
+
+          token = os.environ["GH_TOKEN"]
+          user = os.environ["USERNAME"]
+          headers = {
+              "Authorization": f"Bearer {token}",
+              "Accept": "application/vnd.github+json",
+              "User-Agent": "readme-top-langs-updater"
+          }
+
+          def api_get(url):
+              req = urllib.request.Request(url, headers=headers)
+              with urllib.request.urlopen(req) as resp:
+                  return json.loads(resp.read().decode())
+
+          repos = api_get(f"https://api.github.com/users/{user}/repos?per_page=100&type=owner")
+          totals = {}
+
+          for repo in repos:
+              if repo.get("fork"):
+                  continue
+              langs = api_get(repo["languages_url"])
+              for lang, bytes_count in langs.items():
+                  totals[lang] = totals.get(lang, 0) + bytes_count
+
+          total_bytes = sum(totals.values()) or 1
+          ranked = sorted(totals.items(), key=lambda x: x[1], reverse=True)[:8]
+
+          lines = [
+              f"* **{lang}** — `{(count / total_bytes) * 100:.1f}%`"
+              for lang, count in ranked
+          ]
+          block = "\n".join(lines) if lines else "* No public language data yet"
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          new_content, count = re.subn(
+              r"(<!-- TOP_LANGS:START -->\n).*?(\n<!-- TOP_LANGS:END -->)",
+              rf"\1{block}\2",
+              content,
+              flags=re.DOTALL
+          )
+
+          if count > 0:
+              with open("README.md", "w", encoding="utf-8") as f:
+                  f.write(new_content)
+          EOF
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || git commit -m "chore: update top languages stats"
+          git push
