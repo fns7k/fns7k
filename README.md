@@ -2,7 +2,7 @@
 
 # Gustavo Andrigo
 
-**Desenvolvimento web · Automação com Python · Eletrônica**
+**Desenvolvimento web · Automação de tarefas · Eletrônica**
 
 [Portfólio](https://gustavoandrigo.cloud) · [LinkedIn](https://www.linkedin.com/in/gustavoandrigo) · [E-mail](mailto:gustavoandrigoalves@gmail.com)
 
