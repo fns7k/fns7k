@@ -16,14 +16,14 @@ Curso **Gestão da Tecnologia da Informação na UMC**. Desenvolvo projetos web 
 
 | Projeto | O que você encontra |
 | :--- | :--- |
-| [AutistSite](https://github.com/fns7k/AutistSite) | Projeto web em HTML, CSS e JavaScript |
-| [Automação de tarefas](https://github.com/fns7k/Criar-automacao-de-Tarefas-usando-pyautogui-) | Automação em Python com PyAutoGUI |
+| [Circle Desk](https://circledeskatendimento.vercel.app/) | Projeto web |
+| [Vitazza Cubagem](http://vitazza-cubagem.vercel.app/) | Projeto web |
 | [Java Oracle](https://github.com/fns7k/JavaOracle_Senai) | Exercícios do curso de Java no SENAI |
 
 ## Tecnologias
 
 **Web e automação** · Python, JavaScript, TypeScript, HTML e CSS  
-**Dados e backend** · SQL, MySQL, Supabase, Firebase e Power BI  
+**Dados e backend** · SQL, MySQL, Supabase, Firebase, Power BI e Excel  
 **Eletrônica e programação** · Arduino, C++ e Java
 
 ## Linguagens nos meus repositórios
