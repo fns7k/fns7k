@@ -16,7 +16,7 @@ Curso **Gestão da Tecnologia da Informação na UMC**. Desenvolvo projetos web 
 
 | Projeto | O que você encontra |
 | :--- | :--- |
-| [Circle Desk](https://circledeskatendimento.vercel.app/) | Projeto web |
+| [Circle Desk](https://circleatendimento.vercel.app/) | Projeto web |
 | [Vitazza Cubagem](http://vitazza-cubagem.vercel.app/) | Projeto web |
 | [Java Oracle](https://github.com/fns7k/JavaOracle_Senai) | Exercícios do curso de Java no SENAI |
 
