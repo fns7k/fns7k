@@ -34,8 +34,8 @@ Participação no total de bytes de código que a API do GitHub identifica nos m
 
 | Linguagem | Distribuição | Participação |
 | :--- | :--- | ---: |
-| **Python** | `████████████────────` | 57,5% |
-| **TypeScript** | `█████───────────────` | 23,7% |
+| **Python** | `███████████─────────` | 57,5% |
+| **TypeScript** | `█████───────────────` | 23,8% |
 | **TeX** | `██──────────────────` | 10,3% |
 | **CSS** | `█───────────────────` | 4,0% |
 | **Java** | `█───────────────────` | 1,6% |
